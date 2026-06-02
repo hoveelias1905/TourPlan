@@ -1,0 +1,10 @@
+# Ignore environment variables (Secrets)
+backend/.env
+.env
+
+# Ignore SQLite databases
+backend/tourplan.db
+*.db
+
+# Ignore frontend node_modules if not already covered
+frontend/node_modules/
